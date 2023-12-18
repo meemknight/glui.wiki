@@ -83,6 +83,23 @@ gl2d::setUserDefinedData(youData); //optional
 
 One detail, whenever I use a vec4 to refer to a transform, the first 2 coordinates are the x and y position on the screen (top left is (0, 0)) and the last 2 components are the width and the height of that element
 
+## Names
+
+Like in ImGui, the names of each widget has to be UNIQUE (per begin end group) If you have 2 widgets with the same name you can just append ## at the end and an unique id. That won't be shown. Don't worry, if you happen to have 2 widgets with the same name I error report that (:
+
+```cpp
+
+ui.Begin(69);
+
+	ui.Button("hello", Colors_White);
+	ui.Button("hello##2", Colors_White, texture);
+
+ui.End();
+
+```
+
+You can also use ui.PushId(), ui.PopId();
+
 ## Example
 
 GLUI is made to be very descriptive. You start with ui.Begin(UniqueId); write your UI and then ui.End();.
