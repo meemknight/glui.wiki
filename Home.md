@@ -167,12 +167,9 @@ ui.Begin(100);
 
 }
 
+```
+
 # Result:
 
 ![](https://github.com/meemknight/photos/blob/master/glui2.gif)
-
-
-```
-
-
 
