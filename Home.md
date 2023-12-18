@@ -1,7 +1,7 @@
 # GLUI Library Documentation
 
-**Version:** 1.0.1 
-**Author:** Luta Vlad  
+**Version:** 1.0.1  
+**Author:** Luta Vlad   
 **GitHub Repository:** [glui](https://github.com/meemknight/glui)
 
 
