@@ -85,6 +85,10 @@ One detail, whenever I use a vec4 to refer to a transform, the first 2 coordinat
 
 ## Example
 
+GLUI is made to be very descriptive. You start with ui.Begin(UniqueId); write your UI and then ui.End();.
+Every frame you call ui.renderFrame(...) at the end. You can have only one ui.Begin(...) each frame, but you can switch between them seamlessly.
+The things that you can write inside are wrote in the next page
+
 ```cpp
 
 #include "gl2d/gl2d.h"
