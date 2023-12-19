@@ -53,6 +53,126 @@ Result:
 
 ![image](https://github.com/meemknight/glui/assets/36445656/bba37767-3970-48d7-99e1-936d9f341ba4)
 
+## Textures
+
+This just displays a texture. The aspect ratio will be maintained and the texture will fill all the space.
+
+```cpp
+
+	ui.Begin(71);
+
+		ui.Texture(1, texture);
+		ui.Texture(2, terrariaTexture);
+
+	ui.End();
+```
+
+Result: 
+
+![image](https://github.com/meemknight/glui/assets/36445656/243322b4-c189-4c97-a197-afb0f77d13c4)
+
+## Toggle
+
+```cpp
+
+	ui.Begin(72);
+
+		static bool toggle1 = 0;
+		static bool toggle2 = 0;
+
+		ui.Toggle("test1 ", Colors_White, &toggle1);
+		ui.Toggle("test2 ", Colors_White, &toggle2, texture, tick);
+
+	ui.End();
+
+```
+
+![result](https://github.com/meemknight/glui/assets/36445656/f8245650-4045-4468-96d6-ec0c8ccbcd3d)
+
+
+## Custom Widget
+
+The custom is a blank widget that allows you do do anything you want. It will return you the transform, and if it is hovered or clicked and you can draw whatever you want there.
+
+```cpp
+
+ui.Begin(73);
+		
+		ui.Text("Custom widget", Colors_White);
+
+		glm::vec4 customTransform = {};
+		bool clicked = 0;
+		bool hovered = 0;
+		if (ui.CustomWidget(23, &customTransform, &hovered, &clicked))
+		{
+			if (clicked)
+			{
+				renderer.renderRectangle(customTransform, Colors_Blue);
+			}
+			else if (hovered)
+			{
+				renderer.renderRectangle(customTransform, Colors_Green);
+			}
+			else
+			{
+				renderer.renderRectangle(customTransform, Colors_Red);
+			}
+		}
+
+	ui.End();
+
+```
+
+Result
+
+![result](https://github.com/meemknight/glui/assets/36445656/d324e852-2807-43db-b602-cd1b90ae2e83)
+
+## Input Text
+
+The input text allows you to type stuff.
+
+```cpp
+
+	ui.Begin(74);
+		
+		ui.Text("Type your name", Colors_White);
+
+		static char buff[20] = {};
+		ui.InputText("Name1", buff, sizeof(buff));
+
+		static char buff2[20] = {};
+		ui.InputText("Name2", buff2, sizeof(buff2), Colors_Red, texture);
+
+	ui.End();
+
+
+```
+
+Result
+
+![result](https://github.com/meemknight/glui/assets/36445656/319731a4-2d23-47c0-8767-d0a9f26d9676)
+
+
+## Sliders
+
+```cpp
+
+	ui.Begin(75);
+
+		static float f = 0;
+		ui.sliderFloat("Test 1", &f, 0, 1);
+
+		static int i = 0;
+		ui.sliderInt("Test 2", &i, 0, 10, texture, Colors_Red, texture, Colors_Green);
+
+	ui.End();
+
+```
+
+Result
+
+![ezgif com-optimize (8)](https://github.com/meemknight/glui/assets/36445656/cc764b39-7cda-430f-a656-17fce23340f9)
+
 
 
 
