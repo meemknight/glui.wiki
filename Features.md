@@ -23,7 +23,7 @@ ui.End();
 
 ```
 
-### Result:
+Result:
 
 ![glui2](https://github.com/meemknight/glui/assets/36445656/fe4423b9-e0c5-4300-99f9-67f537772c25)
 
@@ -48,6 +48,8 @@ There are many widgets and you can even have submenus so let's look at all of th
 
 	ui.End();
 ```
+
+Result:
 
 ![image](https://github.com/meemknight/glui/assets/36445656/bba37767-3970-48d7-99e1-936d9f341ba4)
 
