@@ -194,3 +194,39 @@ Result
 
 ![ezgif com-optimize (9)](https://github.com/meemknight/glui/assets/36445656/4db0511c-9cc1-4761-99b9-2f3b78f2c171)
 
+## Colums
+
+```cpp
+
+	ui.Begin(77);
+		
+		static glm::vec4 color = {0,0,0,1};
+		ui.colorPicker("player color", &color[0]);
+
+		static glm::vec4 color2 = {0,0,0,1};
+		ui.colorPicker("player color2", &color2[0], texture, texture);
+
+		ui.newColum(1); //unique colum id
+
+		static bool toggle1 = 0;
+		static bool toggle2 = 0;
+
+		ui.Toggle("##1", color, &toggle1, texture, tick);
+		ui.Toggle("##2", color2, &toggle2, texture, tick);
+
+		ui.newColum(2); //unique colum id
+
+		static bool toggle3 = 0;
+		static bool toggle4 = 0;
+		ui.Toggle("##3", color, &toggle3, texture, tick);
+		ui.Toggle("##4", color2, &toggle4, texture, tick);
+
+	ui.End();
+
+
+```
+
+Result
+
+![ezgif com-optimize (10)](https://github.com/meemknight/glui/assets/36445656/9d49fc4d-70b6-4032-a531-06eb81da633e)
+
