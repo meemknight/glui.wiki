@@ -174,5 +174,23 @@ Result
 ![ezgif com-optimize (8)](https://github.com/meemknight/glui/assets/36445656/cc764b39-7cda-430f-a656-17fce23340f9)
 
 
+## Color picker
 
+```cpp
+
+	ui.Begin(76);
+
+		static glm::vec3 color = {};
+		ui.colorPicker("player color", &color[0]);
+
+		static glm::vec3 color2 = {};
+		ui.colorPicker("player color2", &color2[0], texture, texture);
+
+	ui.End();
+
+```
+
+Result
+
+![ezgif com-optimize (9)](https://github.com/meemknight/glui/assets/36445656/4db0511c-9cc1-4761-99b9-2f3b78f2c171)
 
