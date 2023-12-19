@@ -171,7 +171,7 @@ Result
 
 Result
 
-![ezgif com-optimize (8)](https://github.com/meemknight/glui/assets/36445656/cc764b39-7cda-430f-a656-17fce23340f9)
+![result](https://github.com/meemknight/glui/assets/36445656/cc764b39-7cda-430f-a656-17fce23340f9)
 
 
 ## Color picker
@@ -192,7 +192,7 @@ Result
 
 Result
 
-![ezgif com-optimize (9)](https://github.com/meemknight/glui/assets/36445656/4db0511c-9cc1-4761-99b9-2f3b78f2c171)
+![result](https://github.com/meemknight/glui/assets/36445656/4db0511c-9cc1-4761-99b9-2f3b78f2c171)
 
 ## Colums
 
@@ -228,5 +228,5 @@ Result
 
 Result
 
-![ezgif com-optimize (10)](https://github.com/meemknight/glui/assets/36445656/9d49fc4d-70b6-4032-a531-06eb81da633e)
+![result](https://github.com/meemknight/glui/assets/36445656/f4fa653b-aaaf-4e3d-bff9-5cae4c35c09d)
 
