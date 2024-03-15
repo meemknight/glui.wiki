@@ -78,6 +78,32 @@ gl2d::setErrorFuncCallback(yourCustomErrorFunc);
 gl2d::setUserDefinedData(youData); //optional
 ```
 
+## Ids (Very Important)
+
+Every widget uses a unique ID, its name, as ImGUI does. So if 2 widgets have the same name for example:
+
+```cpp
+ui.Text("test", Colors_Blue);
+ui.Text("test", Colors_Blue);
+```
+
+You can fix it like this:
+
+```cpp
+ui.Text("test##1", Colors_Blue);
+ui.Text("test##2", Colors_Blue);
+```
+Where everything after ## will not be shown in the text widget.
+
+Or like this:
+
+
+```cpp
+ui.Text("test", Colors_Blue);
+ui.PushId(1);
+	ui.Text("test", Colors_Blue);
+ui.PopId();
+```
 
 ## Transforms
 
