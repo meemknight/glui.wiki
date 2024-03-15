@@ -78,7 +78,7 @@ gl2d::setErrorFuncCallback(yourCustomErrorFunc);
 gl2d::setUserDefinedData(youData); //optional
 ```
 
-## Ids (Very Important)
+## Ids * Very Important *
 
 Every widget uses a unique ID, its name, as ImGUI does. So if 2 widgets have the same name for example:
 
